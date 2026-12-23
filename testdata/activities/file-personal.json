@@ -1,0 +1,64 @@
+{
+  "type": "message",
+  "id": "1700000000006",
+  "timestamp": "2023-11-14T22:13:06.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-1",
+    "name": "Ada",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000a1"
+  },
+  "conversation": {
+    "conversationType": "personal",
+    "tenantId": "tenant-1",
+    "id": "a:conversation-1"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "textFormat": "plain",
+  "attachments": [
+    {
+      "contentType": "application/vnd.microsoft.teams.file.download.info",
+      "contentUrl": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/Documents/Microsoft Teams Chat Files/invoice.pdf",
+      "name": "invoice.pdf",
+      "content": {
+        "downloadUrl": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/_layouts/15/download.aspx?UniqueId=00000000-0000-0000-0000-0000000000f1&Translate=false&tempauth=FAKE-GRANT-1&ApiVersion=2.0",
+        "uniqueId": "00000000-0000-0000-0000-0000000000F1",
+        "fileType": "pdf",
+        "etag": "\"{00000000-0000-0000-0000-0000000000F1},1\""
+      }
+    },
+    {
+      "contentType": "application/vnd.microsoft.teams.file.download.info",
+      "contentUrl": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/Documents/Microsoft Teams Chat Files/résumé.docx",
+      "name": "résumé.docx",
+      "content": {
+        "downloadUrl": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/_layouts/15/download.aspx?UniqueId=00000000-0000-0000-0000-0000000000f2&Translate=false&tempauth=FAKE-GRANT-2&ApiVersion=2.0",
+        "uniqueId": "00000000-0000-0000-0000-0000000000F2",
+        "fileType": "docx",
+        "etag": "\"{00000000-0000-0000-0000-0000000000F2},1\""
+      }
+    },
+    {
+      "contentType": "text/html",
+      "content": "<p></p>"
+    }
+  ],
+  "entities": [
+    {
+      "type": "clientInfo",
+      "locale": "en-US",
+      "country": "US",
+      "platform": "Web",
+      "timezone": "America/Los_Angeles"
+    }
+  ],
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    }
+  }
+}

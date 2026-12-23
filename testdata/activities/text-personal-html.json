@@ -1,0 +1,44 @@
+{
+  "type": "message",
+  "id": "1700000000002",
+  "timestamp": "2023-11-14T22:13:02.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-1",
+    "name": "Ada",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000a1"
+  },
+  "conversation": {
+    "conversationType": "personal",
+    "tenantId": "tenant-1",
+    "id": "a:conversation-1"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "textFormat": "plain",
+  "locale": "de-DE",
+  "text": "wo ist mein Päckchen? 📦",
+  "attachments": [
+    {
+      "contentType": "text/html",
+      "content": "<p>wo ist <strong>mein</strong> Päckchen? 📦</p>"
+    }
+  ],
+  "entities": [
+    {
+      "type": "clientInfo",
+      "locale": "en-US",
+      "country": "US",
+      "platform": "Windows",
+      "timezone": "America/Los_Angeles"
+    }
+  ],
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    }
+  }
+}
