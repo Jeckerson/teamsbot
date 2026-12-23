@@ -1,0 +1,232 @@
+[
+  {
+    "Fixture": "button-string-value.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000004",
+      "replyToId": "1690000000000",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "Yes",
+    "Value": "yes",
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "card-attachment.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000008",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "look at this",
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "card-execute.json",
+    "Type": "invoke",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "f:1700000000010",
+      "replyToId": "1690000000000",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Value": {
+      "action": {
+        "type": "Action.Execute",
+        "id": "send",
+        "title": "Send",
+        "verb": "form.answer",
+        "data": {
+          "form_id": 7,
+          "question": "size"
+        }
+      },
+      "trigger": "manual"
+    },
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "card-submit.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000003",
+      "replyToId": "1690000000000",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Value": {
+      "action": "confirm",
+      "order_id": 41
+    },
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "channel-mention.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "19:channel-1@thread.tacv2;messageid=1700000000005",
+      "conversationType": "channel",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000005",
+      "userId": "29:user-2",
+      "userName": "Bo",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000b2"
+    },
+    "Text": "how many parcels today?",
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "file-personal.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000006",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Files": [
+      {
+        "Name": "invoice.pdf",
+        "DownloadURL": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/_layouts/15/download.aspx?UniqueId=00000000-0000-0000-0000-0000000000f1&Translate=false&tempauth=FAKE-GRANT-1&ApiVersion=2.0",
+        "UniqueID": "00000000-0000-0000-0000-0000000000F1",
+        "FileType": "pdf"
+      },
+      {
+        "Name": "résumé.docx",
+        "DownloadURL": "https://contoso-my.sharepoint.com/personal/ada_contoso_com/_layouts/15/download.aspx?UniqueId=00000000-0000-0000-0000-0000000000f2&Translate=false&tempauth=FAKE-GRANT-2&ApiVersion=2.0",
+        "UniqueID": "00000000-0000-0000-0000-0000000000F2",
+        "FileType": "docx"
+      }
+    ],
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "image-pasted.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000007",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "it looks like this",
+    "Files": null,
+    "Images": [
+      {
+        "Name": "",
+        "ContentType": "image/*",
+        "ContentURL": "https://smba.trafficmanager.net/amer/v3/attachments/0-fake-image/views/original"
+      }
+    ],
+    "Links": null
+  },
+  {
+    "Fixture": "text-personal-html.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000002",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "wo ist mein Päckchen? 📦",
+    "Files": null,
+    "Images": null,
+    "Links": null
+  },
+  {
+    "Fixture": "text-personal-links.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000009",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "https://files.example/view/1?usp=share\n\nSign-up form",
+    "Files": null,
+    "Images": null,
+    "Links": [
+      "https://files.example/view/1?usp=share",
+      "https://forms.example/f/2?usp=header&hl=en"
+    ]
+  },
+  {
+    "Fixture": "text-personal.json",
+    "Type": "message",
+    "Ref": {
+      "channelId": "msteams",
+      "serviceUrl": "https://smba.trafficmanager.net/amer/",
+      "conversationId": "a:conversation-1",
+      "conversationType": "personal",
+      "tenantId": "tenant-1",
+      "activityId": "1700000000001",
+      "userId": "29:user-1",
+      "userName": "Ada",
+      "userAadObjectId": "00000000-0000-0000-0000-0000000000a1"
+    },
+    "Text": "where is my parcel?",
+    "Files": null,
+    "Images": null,
+    "Links": null
+  }
+]

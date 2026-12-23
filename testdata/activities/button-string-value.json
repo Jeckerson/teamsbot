@@ -1,0 +1,29 @@
+{
+  "type": "message",
+  "id": "1700000000004",
+  "timestamp": "2023-11-14T22:13:04.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-1",
+    "name": "Ada",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000a1"
+  },
+  "conversation": {
+    "conversationType": "personal",
+    "tenantId": "tenant-1",
+    "id": "a:conversation-1"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "replyToId": "1690000000000",
+  "text": "Yes",
+  "value": "yes",
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    }
+  }
+}

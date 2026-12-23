@@ -1,0 +1,51 @@
+{
+  "type": "invoke",
+  "id": "f:1700000000010",
+  "timestamp": "2023-11-14T22:13:10.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-1",
+    "name": "Ada",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000a1"
+  },
+  "conversation": {
+    "conversationType": "personal",
+    "tenantId": "tenant-1",
+    "id": "a:conversation-1"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "name": "adaptiveCard/action",
+  "replyToId": "1690000000000",
+  "locale": "en-US",
+  "entities": [
+    {
+      "type": "clientInfo",
+      "locale": "en-US",
+      "country": "US",
+      "platform": "Web",
+      "timezone": "America/Los_Angeles"
+    }
+  ],
+  "value": {
+    "action": {
+      "type": "Action.Execute",
+      "id": "send",
+      "title": "Send",
+      "verb": "form.answer",
+      "data": {
+        "form_id": 7,
+        "question": "size"
+      }
+    },
+    "trigger": "manual"
+  },
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    }
+  }
+}

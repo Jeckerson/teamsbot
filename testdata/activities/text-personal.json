@@ -1,0 +1,38 @@
+{
+  "type": "message",
+  "id": "1700000000001",
+  "timestamp": "2023-11-14T22:13:01.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-1",
+    "name": "Ada",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000a1"
+  },
+  "conversation": {
+    "conversationType": "personal",
+    "tenantId": "tenant-1",
+    "id": "a:conversation-1"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "textFormat": "plain",
+  "locale": "en-US",
+  "text": "where is my parcel?",
+  "entities": [
+    {
+      "type": "clientInfo",
+      "locale": "en-US",
+      "country": "US",
+      "platform": "Web",
+      "timezone": "America/Los_Angeles"
+    }
+  ],
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    }
+  }
+}

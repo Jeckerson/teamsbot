@@ -1,0 +1,47 @@
+{
+  "type": "message",
+  "id": "1700000000005",
+  "timestamp": "2023-11-14T22:13:05.000Z",
+  "serviceUrl": "https://smba.trafficmanager.net/amer/",
+  "channelId": "msteams",
+  "from": {
+    "id": "29:user-2",
+    "name": "Bo",
+    "aadObjectId": "00000000-0000-0000-0000-0000000000b2"
+  },
+  "conversation": {
+    "isGroup": true,
+    "conversationType": "channel",
+    "tenantId": "tenant-1",
+    "id": "19:channel-1@thread.tacv2;messageid=1700000000005"
+  },
+  "recipient": {
+    "id": "28:bot-1",
+    "name": "Echo"
+  },
+  "textFormat": "plain",
+  "text": "<at>Echo</at> how many parcels today?",
+  "attachments": [
+    {
+      "contentType": "text/html",
+      "content": "<div><div><span itemscope=\"\" itemtype=\"http://schema.skype.com/Mention\" itemid=\"0\">Echo</span> how many parcels today?</div></div>"
+    }
+  ],
+  "entities": [
+    {
+      "type": "mention",
+      "text": "<at>Echo</at>",
+      "mentioned": {
+        "id": "28:bot-1",
+        "name": "Echo"
+      }
+    }
+  ],
+  "channelData": {
+    "tenant": {
+      "id": "tenant-1"
+    },
+    "teamsChannelId": "19:channel-1@thread.tacv2",
+    "teamsTeamId": "19:team-1@thread.tacv2"
+  }
+}
